@@ -108,7 +108,7 @@
   <div class="menu__panel" aria-hidden="true"></div>
   <div class="menu__inner">
     <div class="menu__head">
-      <span class="mono">/ INDEX — 09</span>
+      <span class="mono">/ INDEX — 10</span>
       <button class="menu__close" id="menuClose" aria-label="Close menu">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>
         Close
@@ -121,9 +121,10 @@
       <a href="#departments" class="menu__link"><span class="menu__idx">04</span><span class="menu__label">Departments</span><span class="menu__arrow" aria-hidden="true">↗</span></a>
       <a href="#leadership" class="menu__link"><span class="menu__idx">05</span><span class="menu__label">Leadership</span><span class="menu__arrow" aria-hidden="true">↗</span></a>
       <a href="#hospital" class="menu__link"><span class="menu__idx">06</span><span class="menu__label">Hospital</span><span class="menu__arrow" aria-hidden="true">↗</span></a>
-      <a href="#gallery" class="menu__link"><span class="menu__idx">07</span><span class="menu__label">Gallery</span><span class="menu__arrow" aria-hidden="true">↗</span></a>
-      <a href="#essentials" class="menu__link"><span class="menu__idx">08</span><span class="menu__label">Essentials</span><span class="menu__arrow" aria-hidden="true">↗</span></a>
-      <a href="#visit" class="menu__link"><span class="menu__idx">09</span><span class="menu__label">Visit</span><span class="menu__arrow" aria-hidden="true">↗</span></a>
+      <a href="#care" class="menu__link"><span class="menu__idx">07</span><span class="menu__label">Care ready</span><span class="menu__arrow" aria-hidden="true">↗</span></a>
+      <a href="#gallery" class="menu__link"><span class="menu__idx">08</span><span class="menu__label">Gallery</span><span class="menu__arrow" aria-hidden="true">↗</span></a>
+      <a href="#essentials" class="menu__link"><span class="menu__idx">09</span><span class="menu__label">Essentials</span><span class="menu__arrow" aria-hidden="true">↗</span></a>
+      <a href="#visit" class="menu__link"><span class="menu__idx">10</span><span class="menu__label">Visit</span><span class="menu__arrow" aria-hidden="true">↗</span></a>
     </nav>
     <div class="menu__foot">
       <div class="menu__col">
@@ -596,6 +597,10 @@
           </a>
         </h2>
         <p class="body-copy body-copy--light">Book an out-patient appointment online, or reach the hospital enquiry desk between 9 AM and 5 PM. Emergency services operate around the clock.</p>
+        <a class="hospital__prep" href="#care">
+          <span>Prepare for your visit</span>
+          <span class="hospital__prep-arrow" aria-hidden="true">→</span>
+        </a>
       </div>
 
       <div class="hospital__right">
@@ -621,10 +626,185 @@
     </div>
   </section>
 
+  <!-- ============ CARE READY / GAMIFIED OPD PREP ============ -->
+  <section class="section care" id="care">
+    <div class="gut">
+      <div class="section-head">
+        <span class="label"><i>/ 07</i> Care ready</span>
+        <span class="label label--right">Interactive · saved on this device</span>
+      </div>
+
+      <div class="care__head">
+        <h2 class="h2 mask-lines">
+          <span class="line"><span class="line__in">Arrive</span></span>
+          <span class="line"><span class="line__in">prepared.</span></span>
+        </h2>
+        <div class="care__intro">
+          <p class="body-copy">A five-step check for your OPD visit. Tick each step to build your readiness score, unlock badges and test what you know. No login — progress stays in this browser.</p>
+          <p class="care__disclaimer mono">General guidance, not medical advice. Confirm test preparation and medicine instructions with the hospital.</p>
+        </div>
+      </div>
+
+      <div class="care__grid">
+        <div class="care__flow">
+          <div class="care__flow-head">
+            <span class="mono">/ Your checklist</span>
+            <span class="mono" id="careCount">0 of 5</span>
+          </div>
+          <div class="care__track" role="progressbar" aria-labelledby="careScoreLabel" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-valuetext="0 of 100, no steps complete" id="careTrack">
+            <span class="care__fill" id="careFill"></span>
+          </div>
+
+          <ol class="care__list" id="careList">
+            <li class="care-step">
+              <label class="care-step__label" for="careStep1">
+                <input class="care-step__input" id="careStep1" type="checkbox" data-points="20" aria-labelledby="careTitle1" aria-describedby="careDesc1">
+                <span class="care-step__box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 5.5" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></span>
+                <span class="care-step__body">
+                  <span class="care-step__meta mono"><span>01</span><span class="care-step__points">20 pts</span></span>
+                  <span class="care-step__title" id="careTitle1">Book or confirm your appointment</span>
+                  <span class="care-step__desc" id="careDesc1">Note the department, date and slot. Online OPD registration is the fastest route.</span>
+                </span>
+              </label>
+              <a class="care-step__cta mono" href="https://aiimsguwahati.ac.in/page/opdappt" target="_blank" rel="noopener">Open OPD registration <span aria-hidden="true">↗</span></a>
+            </li>
+
+            <li class="care-step">
+              <label class="care-step__label" for="careStep2">
+                <input class="care-step__input" id="careStep2" type="checkbox" data-points="20" aria-labelledby="careTitle2" aria-describedby="careDesc2">
+                <span class="care-step__box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 5.5" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></span>
+                <span class="care-step__body">
+                  <span class="care-step__meta mono"><span>02</span><span class="care-step__points">20 pts</span></span>
+                  <span class="care-step__title" id="careTitle2">Carry the right documents</span>
+                  <span class="care-step__desc" id="careDesc2">A government photo ID, appointment slip, referral letter and any previous reports or scans.</span>
+                </span>
+              </label>
+            </li>
+
+            <li class="care-step">
+              <label class="care-step__label" for="careStep3">
+                <input class="care-step__input" id="careStep3" type="checkbox" data-points="20" aria-labelledby="careTitle3" aria-describedby="careDesc3">
+                <span class="care-step__box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 5.5" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></span>
+                <span class="care-step__body">
+                  <span class="care-step__meta mono"><span>03</span><span class="care-step__points">20 pts</span></span>
+                  <span class="care-step__title" id="careTitle3">List medicines and allergies</span>
+                  <span class="care-step__desc" id="careDesc3">Bring current prescriptions, doses and known allergies. Do not stop prescribed medicine on your own.</span>
+                </span>
+              </label>
+            </li>
+
+            <li class="care-step">
+              <label class="care-step__label" for="careStep4">
+                <input class="care-step__input" id="careStep4" type="checkbox" data-points="20" aria-labelledby="careTitle4" aria-describedby="careDesc4">
+                <span class="care-step__box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 5.5" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></span>
+                <span class="care-step__body">
+                  <span class="care-step__meta mono"><span>04</span><span class="care-step__points">20 pts</span></span>
+                  <span class="care-step__title" id="careTitle4">Check test preparation</span>
+                  <span class="care-step__desc" id="careDesc4">If a test is planned, confirm fasting, timing and other instructions with the hospital before you travel.</span>
+                </span>
+              </label>
+              <a class="care-step__cta mono" href="tel:+913612912011">Call the enquiry desk <span aria-hidden="true">↗</span></a>
+            </li>
+
+            <li class="care-step">
+              <label class="care-step__label" for="careStep5">
+                <input class="care-step__input" id="careStep5" type="checkbox" data-points="20" aria-labelledby="careTitle5" aria-describedby="careDesc5">
+                <span class="care-step__box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 5.5" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></span>
+                <span class="care-step__body">
+                  <span class="care-step__meta mono"><span>05</span><span class="care-step__points">20 pts</span></span>
+                  <span class="care-step__title" id="careTitle5">Plan travel and arrival</span>
+                  <span class="care-step__desc" id="careDesc5">Aim to arrive 30 minutes early. Emergency care is open 24 hours on 0361 280 0630.</span>
+                </span>
+              </label>
+            </li>
+          </ol>
+          <noscript><p class="care__noscript mono">The checklist works without JavaScript; scoring and the quiz need it.</p></noscript>
+        </div>
+
+        <aside class="care__panel" id="carePanel" aria-labelledby="careScoreLabel">
+          <div class="care__panel-head">
+            <span class="mono" id="careScoreLabel">/ Visit score</span>
+            <span class="mono">Saved locally</span>
+          </div>
+
+          <div class="care__ring-wrap">
+            <svg class="care__ring" viewBox="0 0 120 120" aria-hidden="true">
+              <circle class="care__ring-bg" cx="60" cy="60" r="52"></circle>
+              <circle class="care__ring-fill" id="careRing" cx="60" cy="60" r="52"></circle>
+            </svg>
+            <div class="care__score">
+              <span class="care__score-num" id="careScore">0</span>
+              <span class="care__score-den mono">/ 100</span>
+            </div>
+          </div>
+
+          <p class="care__level" id="careLevel" aria-live="polite">Not started</p>
+          <p class="care__level-note" id="careLevelNote">Tick your first step to begin.</p>
+
+          <ul class="care__badges" aria-label="Readiness badges">
+            <li class="care-badge" data-badge="1">
+              <span class="care-badge__mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 5.5" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></span>
+              <span class="care-badge__text"><b>First check</b><span class="mono">1 step · 20 pts</span></span>
+              <span class="care-badge__state mono">Locked</span>
+            </li>
+            <li class="care-badge" data-badge="3">
+              <span class="care-badge__mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 5.5" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></span>
+              <span class="care-badge__text"><b>Halfway there</b><span class="mono">3 steps · 60 pts</span></span>
+              <span class="care-badge__state mono">Locked</span>
+            </li>
+            <li class="care-badge" data-badge="5">
+              <span class="care-badge__mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 5.5" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></span>
+              <span class="care-badge__text"><b>Care ready</b><span class="mono">All 5 steps · 100 pts</span></span>
+              <span class="care-badge__state mono">Locked</span>
+            </li>
+          </ul>
+
+          <div class="care__panel-foot">
+            <p class="mono">No account. No personal data leaves this browser.</p>
+            <button class="care__reset" id="careReset" type="button">Reset progress <span aria-hidden="true">↺</span></button>
+          </div>
+        </aside>
+      </div>
+
+      <div class="care__quiz" id="careQuiz">
+        <div class="care__quiz-head">
+          <span class="mono">/ Visit IQ</span>
+          <span class="mono" id="careQuizBest">Best 0 / 3</span>
+        </div>
+        <div class="care__quiz-grid">
+          <div class="care__quiz-copy">
+            <h3 class="care__quiz-title">Three questions.<br>Thirty seconds.</h3>
+            <p class="care__quiz-note">A quick check on preparing for an OPD visit. Answers stay in this browser.</p>
+            <div class="care__dots" id="careQuizDots" aria-hidden="true">
+              <span class="care__dot is-current"></span><span class="care__dot"></span><span class="care__dot"></span>
+            </div>
+            <p class="mono care__quiz-progress" id="careQuizProgress">Question 1 of 3</p>
+          </div>
+
+          <div class="care__quiz-body">
+            <div id="careQuizPanel">
+              <p class="care__q" id="careQuestion" tabindex="-1"></p>
+              <div class="care__options" id="careOptions" role="group" aria-labelledby="careQuestion"></div>
+              <p class="care__feedback" id="careFeedback" role="status" aria-live="polite"></p>
+              <button class="care__next" id="careNext" type="button" hidden>Next question <span aria-hidden="true">→</span></button>
+            </div>
+            <div class="care__result" id="careResult" hidden>
+              <p class="care__result-score"><span id="careQuizScore">0</span><span class="mono"> / 3</span></p>
+              <p class="care__result-note" id="careQuizResultNote"></p>
+              <button class="care__next" id="careQuizRetry" type="button">Try again <span aria-hidden="true">↺</span></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p class="sr-only" id="careAnnounce" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+
   <!-- ============ GALLERY ============ -->
   <section class="section gallery" id="gallery">
     <div class="gut gallery__head">
-      <span class="label"><i>/ 07</i> Gallery</span>
+      <span class="label"><i>/ 08</i> Gallery</span>
       <div class="gallery__title">
         <h2 class="h2 mask-lines">
           <span class="line"><span class="line__in">Life at</span></span>
@@ -655,7 +835,7 @@
   <section class="section essentials" id="essentials">
     <div class="gut">
       <div class="section-head">
-        <span class="label"><i>/ 08</i> Essentials</span>
+        <span class="label"><i>/ 09</i> Essentials</span>
         <span class="label label--right">Quick access</span>
       </div>
       <div class="essentials__head">
@@ -706,7 +886,7 @@
   <section class="section visit" id="visit" data-theme="dark">
     <div class="gut visit__grid">
       <div class="visit__copy">
-        <span class="label label--light"><i>/ 09</i> Visit</span>
+        <span class="label label--light"><i>/ 10</i> Visit</span>
         <h2 class="h2 mask-lines">
           <span class="line"><span class="line__in">Find us at</span></span>
           <span class="line"><span class="line__in">Changsari.</span></span>
@@ -750,7 +930,7 @@
   <footer class="footer" id="contact">
     <div class="footer__cta-wrap gut">
       <div class="footer__cta">
-        <span class="label label--light"><i>/ 10</i> Get in touch</span>
+        <span class="label label--light"><i>/ 11</i> Get in touch</span>
         <a class="footer__email" href="mailto:info@aiimsguwahati.ac.in">info@aiimsguwahati.ac.in<span aria-hidden="true">↗</span></a>
         <div class="footer__cta-row">
           <p>For appointments, academic queries, recruitment and media — write to the institute, or call the enquiry desk.</p>
@@ -824,6 +1004,7 @@
 <script src="assets/lib/ScrollTrigger.min.js"></script>
 <script src="assets/lib/lenis.min.js"></script>
 <script src="js/main.js"></script>
+<script src="js/care-ready.js"></script>
 <noscript><style>.loader{display:none}.hero__title .line__in,.h2 .line__in{transform:none}</style></noscript>
 </body>
 </html>

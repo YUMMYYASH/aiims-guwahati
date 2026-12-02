@@ -3,3 +3,16 @@
 Thumbs.db
 desktop.ini
 *.log
+
+.vercel
+.env*
+deck.html
+
+build/node_modules/
+build/.chrome-pdf-*/
+build/preview/
+build/shots/
+build/deck.html
+build/*.png
+!build/care-flow.png
+!build/care-quiz.png

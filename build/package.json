@@ -1,0 +1,14 @@
+{
+  "name": "deck-build",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "pptx": "node build-pptx.js",
+    "pdf": "node build-pdf.js",
+    "preview": "node preview.js",
+    "shots": "powershell -ExecutionPolicy Bypass -File ./optimize-shots.ps1"
+  },
+  "dependencies": {
+    "pptxgenjs": "^3.12.0"
+  }
+}
